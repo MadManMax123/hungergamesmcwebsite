@@ -48,3 +48,6 @@ desktop.ini
 *.log
 *.swp
 *.swo
+
+.vercel
+.env*
