@@ -3,7 +3,7 @@ import Count from '@/components/Count';
 import { Icon } from '@/components/Item';
 import Join from '@/components/Join';
 
-const DOORS = [['/schedule', 'Timeline', 'Scrub through all 74 hours.', 'Clock'], ['/arena', 'The arena', 'Watch the border close.', 'Compass'],
+const DOORS = [['/schedule', 'Timeline', 'Scrub through all 22 hours.', 'Clock'], ['/arena', 'The arena', 'Watch the border close.', 'Compass'],
   ['/events', 'Events', 'What the Gamemakers can do to you.', 'TNT'], ['/items', 'Armoury', 'Custom items and recipes.', '@rain_charge'],
   ['/loot', 'Loot', 'Search every chest.', '@cornucopia_icon'], ['/redeem', 'Code terminal', 'Blessing or curse?', 'Paper']];
 
@@ -18,7 +18,7 @@ export default function Home() {
       <div className="cta"><Link className="btn" href="/schedule">Enter the arena</Link><a className="btn" href="#join">Join the server</a><Link className="btn ghost" href="/redeem">Redeem a code</Link></div>
     </section>
     <div className="stats">
-      {[[40, 'Tributes'], [74, 'Hours'], [4100, 'Starting border'], [200, 'Final border']].map(([n, l]) =>
+      {[[40, 'Tributes'], [22, 'Hours'], [4100, 'Starting border'], [200, 'Final border']].map(([n, l]) =>
         <div className="card stat" key={l}><b><Count to={n} /></b>{l}</div>)}
     </div>
     <h2>Access channels</h2>

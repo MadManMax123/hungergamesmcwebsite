@@ -82,12 +82,6 @@ export default function Redeem() {
       <Effects title="Blessings" kind="good" list={GOOD} />
       <Effects title="Curses" kind="bad" list={BAD} />
     </div>
-    <h2>Possible outcomes</h2>
-    <p className="sub">Each code works once. The effect is picked at random.</p>
-    <div className="grid">
-      <Effects title="Blessings" kind="good" list={GOOD} />
-      <Effects title="Curses" kind="bad" list={BAD} />
-    </div>
     <div className="log">{log.map((l, i) => <p key={i}>{l}</p>)}</div>
   </>;
 }

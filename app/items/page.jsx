@@ -10,13 +10,13 @@ const ITEMS = [
     grid: ['Spider Eye', 'Gunpowder', 'Spider Eye', 'Gunpowder', 'Slimeball', 'Gunpowder', 'Spider Eye', 'Gunpowder', 'Spider Eye'] },
   { name: 'Stasis Block', src: 'stasis_block', text: ['Place it, crouch and throw an ender pearl into it to receive a Stasis Rod.', 'Reel in to teleport there; the block breaks and returns a pearl.', 'Break it by hand and the pearl’s owner is teleported. With no pearl inside, it explodes like TNT.', 'Explosions can destroy it (cobblestone resistance).'],
     grid: ['Obsidian', _, 'Obsidian', _, 'Ender Pearl', _, 'Obsidian', _, 'Obsidian'] },
-  { name: 'Totem of Undying', src: 'totem_of_undying', text: ['Works as normal, with a custom look. One is issued before each main survival window.'],
+  { name: 'Totem of Undying', src: 'totem_of_undying', text: ['Works as normal, with a custom look. One is issued when main survival begins.'],
     grid: ['Amethyst Shard', 'Amethyst Shard', 'Amethyst Shard', _, 'Ender Pearl', _, 'Gold Nugget', 'Gold Nugget', 'Gold Nugget'] },
   { name: 'Mockingjay Wings', src: 'elytra', text: ['Granted only during the Mockingjay event. Cannot be crafted.'] },
   { name: 'Treasure Map', vanilla: 'Map', text: ['Rarely inside a supply crate. A red X marks the crate.', 'After the crate is opened, tributes in the map area show live for 20 minutes.'] },
   { name: 'Code paper', vanilla: 'Paper', text: ['Found in code chests. Enter it in the code terminal.'] },
-  { name: 'Code chest', src: 'code_chest_icon', text: ['Oxidized copper chest with a spinning marker. Refills every 20 minutes.'] },
-  { name: 'Cornucopia chest', src: 'cornucopia_icon', text: ['Gold chest with the best loot. Refills at 9 AM and 9 PM.'] },
+  { name: 'Code chest', src: 'code_chest_icon', text: ['Oxidized copper chest with a spinning marker. Refills when main survival starts, then every real hour.'] },
+  { name: 'Cornucopia chest', src: 'cornucopia_icon', text: ['Gold chest with the best loot. Refills when main survival starts.'] },
 ];
 
 export default function CustomItems() {

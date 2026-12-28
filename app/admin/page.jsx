@@ -28,7 +28,7 @@ export default function Admin() {
       ['/redeem <code>', 'Player command for a 32 character code'],
     ].map(([c, e]) => [<code key={c}>{c}</code>, e])} />
     <h2>Menu only</h2>
-    <ul><li>Start or stop Mockingjay.</li><li>Spawn 15 test phantoms.</li></ul>
+    <ul><li>Start or stop Mockingjay.</li></ul>
     <h2>Server notes</h2>
     <ul><li>Tournament state is saved and survives restarts.</li><li>config/hungergames.properties holds redeem_url and codes_url.</li><li>Without codes_url, codes come from config/hungergames_codes.txt, each used once.</li></ul>
   </>;
